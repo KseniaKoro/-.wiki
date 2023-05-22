@@ -19,4 +19,4 @@
 
 ![image](https://github.com/KseniaKoro/-/assets/131170444/26ee6bb7-32af-48a2-8690-97ecc5a1ed81)
 
-## 1. Вещественный логарифм
+
